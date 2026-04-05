@@ -1,11 +1,11 @@
-import React from 'react';
+import type { FC } from 'react';
 import { Palette, Gamepad2, Settings } from 'lucide-react';
 
 interface Props {
   onNavigate: (page: 'WHITEBOARD' | 'RPS') => void;
 }
 
-export const LandingPage: React.FC<Props> = ({ onNavigate }) => {
+export const LandingPage: FC<Props> = ({ onNavigate }) => {
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col items-center justify-center p-8 transition-colors duration-300">
       

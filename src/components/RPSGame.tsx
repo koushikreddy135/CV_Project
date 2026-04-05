@@ -1,4 +1,5 @@
-import React, { useEffect, useRef, useState, useCallback } from 'react';
+import { useEffect, useRef, useState, useCallback } from 'react';
+import type { FC } from 'react';
 import { useHandTracking } from '../hooks/useHandTracking';
 import { detectRPSGesture } from '../utils/rpsDetector';
 import type { RPSMove } from '../utils/rpsDetector';
@@ -8,7 +9,7 @@ interface Props {
   onBack: () => void;
 }
 
-export const RPSGame: React.FC<Props> = ({ onBack }) => {
+export const RPSGame: FC<Props> = ({ onBack }) => {
   const { videoRef, handLandmarker, isReady, startWebcam, stopWebcam } = useHandTracking();
   const requestRef = useRef<number>(0);
 

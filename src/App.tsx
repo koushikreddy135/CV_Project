@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { LandingPage } from './components/LandingPage';
 import { Whiteboard } from './components/Whiteboard';
 import { RPSGame } from './components/RPSGame';

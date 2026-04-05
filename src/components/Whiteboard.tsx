@@ -1,4 +1,5 @@
-import React, { useEffect, useRef, useState, useCallback } from 'react';
+import { useEffect, useRef, useState, useCallback } from 'react';
+import type { FC } from 'react';
 import { useHandTracking } from '../hooks/useHandTracking';
 import { useCanvasDrawing } from '../hooks/useCanvasDrawing';
 import { detectGesture } from '../utils/gestureDetector';
@@ -6,7 +7,7 @@ import type { GestureState } from '../utils/gestureDetector';
 import { TopBar } from './TopBar';
 import type { ShapeMode } from './TopBar';
 
-export const Whiteboard: React.FC<{ onBack: () => void }> = ({ onBack }) => {
+export const Whiteboard: FC<{ onBack: () => void }> = ({ onBack }) => {
   const { videoRef, handLandmarker, isReady, startWebcam, stopWebcam } = useHandTracking();
   const [size, setSize] = useState(5);
   const [mode, setMode] = useState<GestureState>('NONE');
